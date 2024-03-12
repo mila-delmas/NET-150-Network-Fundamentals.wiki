@@ -15,5 +15,7 @@ When I was trying to connect my 3 switches to the router, there were only 2 port
 Things to note about the lab are:
 
 take your time when inputting the addresses and also double-check that you have turned connections on
+
 make a separate "network" for any serial connection that happens between routers
+
 make sure to pay attention to the CIDR number to know how to subnet each IP
